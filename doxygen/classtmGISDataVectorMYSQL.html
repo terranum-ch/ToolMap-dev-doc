@@ -331,9 +331,12 @@ Protected Member Functions</h2></td></tr>
 <tr class="memitem:a0b69adea548b2a8f08727e0806f06e88" id="r_a0b69adea548b2a8f08727e0806f06e88"><td class="memItemLeft" align="right" valign="top"><a id="a0b69adea548b2a8f08727e0806f06e88" name="a0b69adea548b2a8f08727e0806f06e88"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>CheckGeometryFields</b> (const wxString &amp;tablename)</td></tr>
 <tr class="separator:a0b69adea548b2a8f08727e0806f06e88"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abc47d106e4c4474d96bb21d97056a30b" id="r_abc47d106e4c4474d96bb21d97056a30b"><td class="memItemLeft" align="right" valign="top"><a id="abc47d106e4c4474d96bb21d97056a30b" name="abc47d106e4c4474d96bb21d97056a30b"></a>
-OGRGeometry *&#160;</td><td class="memItemRight" valign="bottom"><b>CreateDataBaseGeometry</b> (MYSQL_ROW &amp;row, const tmArrayULong &amp;row_lengths, int geometry_col=0)</td></tr>
-<tr class="separator:abc47d106e4c4474d96bb21d97056a30b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a16c545a4e2dacd42bfcc56e368089da5" id="r_a16c545a4e2dacd42bfcc56e368089da5"><td class="memItemLeft" align="right" valign="top"><a id="a16c545a4e2dacd42bfcc56e368089da5" name="a16c545a4e2dacd42bfcc56e368089da5"></a>
+OGRGeometry *&#160;</td><td class="memItemRight" valign="bottom"><b>CreateDataBaseGeometry</b> (MYSQL_ROW &amp;row, const tmArrayULong &amp;row_lengths, int geometry_col=0, OGRwkbGeometryType expected_type=wkbUnknown)</td></tr>
+<tr class="separator:a16c545a4e2dacd42bfcc56e368089da5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8fee333925753403aadeb68723aff330" id="r_a8fee333925753403aadeb68723aff330"><td class="memItemLeft" align="right" valign="top"><a id="a8fee333925753403aadeb68723aff330" name="a8fee333925753403aadeb68723aff330"></a>
+OGRGeometry *&#160;</td><td class="memItemRight" valign="bottom"><b>_GetNextValidGeometry</b> (MYSQL_ROW &amp;row, tmArrayULong &amp;row_lengths, long &amp;oid, OGRwkbGeometryType expected_type)</td></tr>
+<tr class="separator:a8fee333925753403aadeb68723aff330"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8302bff751ef387bc27f9dcf8494ec18" id="r_a8302bff751ef387bc27f9dcf8494ec18"><td class="memItemLeft" align="right" valign="top">long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8302bff751ef387bc27f9dcf8494ec18">GetOid</a> (MYSQL_ROW &amp;row, const int &amp;col)</td></tr>
 <tr class="memdesc:a8302bff751ef387bc27f9dcf8494ec18"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get object ID from MYSQL row results.  <br /></td></tr>
 <tr class="separator:a8302bff751ef387bc27f9dcf8494ec18"><td class="memSeparator" colspan="2">&#160;</td></tr>
