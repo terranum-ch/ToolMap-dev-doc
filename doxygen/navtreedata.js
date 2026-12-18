@@ -68,8 +68,8 @@ var NAVTREEINDEX =
 "Misc.html",
 "classQueriesList.html",
 "classtmEditManager.html#a4b3f07a9d239d4fdb2f8334556749ac6",
-"classtmSymbolDLGRaster.html",
-"menumanager_8cpp.html"
+"classtmSymbolDLGPolygon.html#aa406e991fadba73957feab9e1f6ec491",
+"managed__aui__wnd_8h_source.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

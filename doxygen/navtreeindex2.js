@@ -44,6 +44,7 @@ var NAVTREEINDEX2 =
 "classtmExportManager.html#aee2a83f510b7b545df5f8d9e9b1aa19b":[10,0,124,4],
 "classtmExportManager.html#af01303c0d87fee0ea6c76398fc58a5b6":[10,0,124,1],
 "classtmExportSelected__DLG.html":[10,0,125],
+"classtmExportSelected__DLG.html#a501f986d39540aaaed18e0e5706da86e":[10,0,125,0],
 "classtmFullSelectSpinCtrl.html":[10,0,126],
 "classtmFullSelectTextCtrl.html":[10,0,127],
 "classtmGISData.html":[10,0,128],
@@ -248,6 +249,5 @@ var NAVTREEINDEX2 =
 "classtmSymbolDLGPointMultiple.html#a4b71c46cc73db871588f79fe138a7699":[10,0,188,0],
 "classtmSymbolDLGPointRule.html":[10,0,189],
 "classtmSymbolDLGPolyRule.html":[10,0,191],
-"classtmSymbolDLGPolygon.html":[10,0,190],
-"classtmSymbolDLGPolygon.html#aa406e991fadba73957feab9e1f6ec491":[10,0,190,0]
+"classtmSymbolDLGPolygon.html":[10,0,190]
 };

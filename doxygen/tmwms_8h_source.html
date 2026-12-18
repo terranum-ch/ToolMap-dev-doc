@@ -146,7 +146,7 @@ $(function(){initNavTree('tmwms_8h_source.html',''); initResizable(true); });
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    wxString GetWMSUrl()<span class="keyword"> const </span>{<span class="keywordflow">return</span> m_wms_url;}</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    wxString GetWMSCapabilitiesURL(<span class="keyword">const</span> wxString &amp; lang = wxEmptyString)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordflow">return</span> m_wms_url + <span class="stringliteral">&quot;&amp;REQUEST=GetCapabilities&quot;</span> + (lang.IsEmpty() ? <span class="stringliteral">&quot;&quot;</span> : <span class="stringliteral">&quot;&amp;lang=&quot;</span> + lang);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordflow">return</span> m_wms_url + <span class="stringliteral">&quot;&amp;REQUEST=GetCapabilities&quot;</span> + (lang.IsEmpty() ? wxString() : <span class="stringliteral">&quot;&amp;lang=&quot;</span> + lang);</div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    }</div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>};</div>
 </div>

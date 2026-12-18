@@ -147,7 +147,7 @@ var annotated_dup =
     [ "tmExportData", "classtmExportData.html", "classtmExportData" ],
     [ "tmExportDataSHP", "classtmExportDataSHP.html", "classtmExportDataSHP" ],
     [ "tmExportManager", "classtmExportManager.html", "classtmExportManager" ],
-    [ "tmExportSelected_DLG", "classtmExportSelected__DLG.html", null ],
+    [ "tmExportSelected_DLG", "classtmExportSelected__DLG.html", "classtmExportSelected__DLG" ],
     [ "tmFullSelectSpinCtrl", "classtmFullSelectSpinCtrl.html", null ],
     [ "tmFullSelectTextCtrl", "classtmFullSelectTextCtrl.html", null ],
     [ "tmGISData", "classtmGISData.html", "classtmGISData" ],

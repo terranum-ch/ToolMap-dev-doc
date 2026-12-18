@@ -249,12 +249,12 @@ static wxString&#160;</td><td class="memItemRight" valign="bottom"><b>DataBaseEs
 
 <p>Open a mysql / mariadb database This function performs the following work: </p>
 <ol type="1">
-<li>Initialize the mysql library if necessary (will be done only once).</li>
-<li>Check that the path (datadir) is not empty and is not different from the previous one</li>
-<li>Close a possible connection and make a new connection. <dl class="params"><dt>Parameters</dt><dd>
+<li>Initialize the mysql library if necessary, restart it if datadir changed.</li>
+<li>Check that the database directory exists.</li>
+<li>Refresh or open the connection and select the database. <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[out]</td><td class="paramname">bool</td><td>return true if opening is working </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">datadir</td><td>path of the database (only one path is working for the whole program, mariadb limitation) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">datadir</td><td>path of the database </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">name</td><td>name of the database </td></tr>
   </table>
   </dd>
