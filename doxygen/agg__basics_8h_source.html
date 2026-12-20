@@ -535,7 +535,7 @@ $(function(){initNavTree('agg__basics_8h_source.html',''); initResizable(true); 
 <div class="line"><a id="l00412" name="l00412"></a><span class="lineno">  412</span> </div>
 <div class="line"><a id="l00413" name="l00413"></a><span class="lineno">  413</span><span class="comment">//----------------------------------------------------------------is_close</span></div>
 <div class="line"><a id="l00414" name="l00414"></a><span class="lineno">  414</span><span class="keyword">inline</span> <span class="keywordtype">bool</span> is_close(<span class="keywordtype">unsigned</span> c) {</div>
-<div class="line"><a id="l00415" name="l00415"></a><span class="lineno">  415</span>    <span class="keywordflow">return</span> (c &amp; ~(path_flags_cw | path_flags_ccw)) == (path_cmd_end_poly | path_flags_close);</div>
+<div class="line"><a id="l00415" name="l00415"></a><span class="lineno">  415</span>    <span class="keywordflow">return</span> (c &amp; ~(path_flags_cw | path_flags_ccw)) == (unsigned(path_cmd_end_poly) | unsigned(path_flags_close));</div>
 <div class="line"><a id="l00416" name="l00416"></a><span class="lineno">  416</span>}</div>
 <div class="line"><a id="l00417" name="l00417"></a><span class="lineno">  417</span> </div>
 <div class="line"><a id="l00418" name="l00418"></a><span class="lineno">  418</span><span class="comment">//------------------------------------------------------------is_next_poly</span></div>
