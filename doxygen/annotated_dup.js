@@ -51,8 +51,6 @@ var annotated_dup =
     [ "ListGenReport", "classListGenReport.html", "classListGenReport" ],
     [ "ListGenReportWithDialog", "classListGenReportWithDialog.html", "classListGenReportWithDialog" ],
     [ "ListGenReportWithStatus", "classListGenReportWithStatus.html", "classListGenReportWithStatus" ],
-    [ "lsCrashReport", "classlsCrashReport.html", null ],
-    [ "lsCrashReport_DLG", "classlsCrashReport__DLG.html", null ],
     [ "Main_PANEL", "classMain__PANEL.html", null ],
     [ "ManagedAuiWnd", "classManagedAuiWnd.html", null ],
     [ "MenuManager", "classMenuManager.html", "classMenuManager" ],

@@ -29,7 +29,8 @@ var searchData=
   ['and_20what_20not_26',['What can it do and what not?',['../wxTreeMultiCtrl.html#what_dp',1,'']]],
   ['appendnode_27',['AppendNode',['../classwxTreeMultiCtrl.html#ae401b7ffc362da9275088af1e478f7eb',1,'wxTreeMultiCtrl']]],
   ['appendwindow_28',['AppendWindow',['../classwxTreeMultiCtrl.html#af2a68759f9961ba6d70d4638ecacf7eb',1,'wxTreeMultiCtrl']]],
-  ['assignwindow_29',['AssignWindow',['../classTreeMultiItemWindow.html#ac2f2f80f816224a2b44a99136cacdf12',1,'TreeMultiItemWindow']]],
-  ['attribobjtype_5fpanel_30',['AttribObjType_PANEL',['../classAttribObjType__PANEL.html',1,'']]],
-  ['azi1_31',['azi1',['../structgeod__geodesicline.html#a1321e3456725622e26f716605d6d02ff',1,'geod_geodesicline']]]
+  ['applysettings_29',['ApplySettings',['../namespaceTelemetry.html#aeb79430c1c41ced605d149c4573a0dbe',1,'Telemetry']]],
+  ['assignwindow_30',['AssignWindow',['../classTreeMultiItemWindow.html#ac2f2f80f816224a2b44a99136cacdf12',1,'TreeMultiItemWindow']]],
+  ['attribobjtype_5fpanel_31',['AttribObjType_PANEL',['../classAttribObjType__PANEL.html',1,'']]],
+  ['azi1_32',['azi1',['../structgeod__geodesicline.html#a1321e3456725622e26f716605d6d02ff',1,'geod_geodesicline']]]
 ];

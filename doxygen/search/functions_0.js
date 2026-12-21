@@ -25,5 +25,6 @@ var searchData=
   ['addtoclayer_22',['AddTOCLayer',['../classDataBaseTM.html#ae7e198848315c793de1b56efdc193ce4',1,'DataBaseTM']]],
   ['appendnode_23',['AppendNode',['../classwxTreeMultiCtrl.html#ae401b7ffc362da9275088af1e478f7eb',1,'wxTreeMultiCtrl']]],
   ['appendwindow_24',['AppendWindow',['../classwxTreeMultiCtrl.html#af2a68759f9961ba6d70d4638ecacf7eb',1,'wxTreeMultiCtrl']]],
-  ['assignwindow_25',['AssignWindow',['../classTreeMultiItemWindow.html#ac2f2f80f816224a2b44a99136cacdf12',1,'TreeMultiItemWindow']]]
+  ['applysettings_25',['ApplySettings',['../namespaceTelemetry.html#aeb79430c1c41ced605d149c4573a0dbe',1,'Telemetry']]],
+  ['assignwindow_26',['AssignWindow',['../classTreeMultiItemWindow.html#ac2f2f80f816224a2b44a99136cacdf12',1,'TreeMultiItemWindow']]]
 ];

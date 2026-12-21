@@ -17,6 +17,7 @@ var dir_aebb8dcc11953d78e620bbef0b9e2183 =
     [ "queriesbuilder.h", "queriesbuilder_8h_source.html", null ],
     [ "queriesdata.h", "queriesdata_8h_source.html", null ],
     [ "scale.h", "scale_8h_source.html", null ],
+    [ "telemetry.h", "telemetry_8h_source.html", null ],
     [ "textparser.h", "textparser_8h.html", "textparser_8h" ],
     [ "tmaattribbatchmanager.h", "tmaattribbatchmanager_8h_source.html", null ],
     [ "tmarraysize.h", "tmarraysize_8h_source.html", null ],

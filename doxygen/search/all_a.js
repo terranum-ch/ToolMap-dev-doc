@@ -18,7 +18,5 @@ var searchData=
   ['loadsnappingstatus_15',['LoadSnappingStatus',['../classSnapping__PANEL.html#ae37c8bc6d3e8848ecdae00c1557effbe',1,'Snapping_PANEL']]],
   ['logwindow_5fdlg_2eh_16',['logwindow_dlg.h',['../logwindow__dlg_8h.html',1,'']]],
   ['lon_17',['lon',['../structgeod__polygon.html#a1403c25e07924bcf75aa4b5942f0945d',1,'geod_polygon']]],
-  ['lon1_18',['lon1',['../structgeod__geodesicline.html#a098d5c22b8a5d7bc8226326d405f5785',1,'geod_geodesicline']]],
-  ['lscrashreport_19',['lsCrashReport',['../classlsCrashReport.html',1,'']]],
-  ['lscrashreport_5fdlg_20',['lsCrashReport_DLG',['../classlsCrashReport__DLG.html',1,'']]]
+  ['lon1_18',['lon1',['../structgeod__geodesicline.html#a098d5c22b8a5d7bc8226326d405f5785',1,'geod_geodesicline']]]
 ];

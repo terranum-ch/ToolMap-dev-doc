@@ -40,6 +40,14 @@ var NAVTREE =
     [ "Todo List", "todo.html", null ],
     [ "Bug List", "bug.html", null ],
     [ "Topics", "topics.html", "topics" ],
+    [ "Namespaces", "namespaces.html", [
+      [ "Namespace List", "namespaces.html", "namespaces_dup" ],
+      [ "Namespace Members", "namespacemembers.html", [
+        [ "All", "namespacemembers.html", null ],
+        [ "Functions", "namespacemembers_func.html", null ],
+        [ "Variables", "namespacemembers_vars.html", null ]
+      ] ]
+    ] ],
     [ "Classes", "annotated.html", [
       [ "Class List", "annotated.html", "annotated_dup" ],
       [ "Class Index", "classes.html", null ],
@@ -67,9 +75,9 @@ var NAVTREEINDEX =
 [
 "Misc.html",
 "classQueriesList.html",
-"classtmEditManager.html#a4b3f07a9d239d4fdb2f8334556749ac6",
-"classtmSymbolDLGPolygon.html#aa406e991fadba73957feab9e1f6ec491",
-"managed__aui__wnd_8h_source.html"
+"classtmEditManager.html#a5a217256882a16dae89940baaaf85a71",
+"classtmSymbolDLGRaster.html#ae95bf069f0d9f08359e68d8698f7bf98",
+"namespaceTelemetry.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

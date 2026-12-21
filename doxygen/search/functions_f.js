@@ -72,6 +72,8 @@ var searchData=
   ['snapping_5fpanel_69',['Snapping_PANEL',['../classSnapping__PANEL.html#a0417e26a9f275bbe2a125e4f39f68f8b',1,'Snapping_PANEL']]],
   ['sortlistitem_70',['SortListItem',['../classListGenReport.html#a8ce82db735a94b61fefa2d578a66a639',1,'ListGenReport']]],
   ['splitgeometry_71',['SplitGeometry',['../classtmGISDataVector.html#aa39b93b0e4608a49b24b61a04b98a4f8',1,'tmGISDataVector']]],
-  ['swapitem_72',['SwapItem',['../classtmCheckListBox.html#ae4b2acb8b94442bb437ebe663ae24fe7',1,'tmCheckListBox']]],
-  ['swaprow_73',['SwapRow',['../classListGenReport.html#a31b1bcb7e45a6253e2d5ebc881df1ed3',1,'ListGenReport']]]
+  ['start_72',['Start',['../namespaceTelemetry.html#ae66b54954a0b323d4254b77fd2be96bd',1,'Telemetry']]],
+  ['stop_73',['Stop',['../namespaceTelemetry.html#a932ce4003e9e61b952a2d6b55a6e8d42',1,'Telemetry']]],
+  ['swapitem_74',['SwapItem',['../classtmCheckListBox.html#ae4b2acb8b94442bb437ebe663ae24fe7',1,'tmCheckListBox']]],
+  ['swaprow_75',['SwapRow',['../classListGenReport.html#a31b1bcb7e45a6253e2d5ebc881df1ed3',1,'ListGenReport']]]
 ];
